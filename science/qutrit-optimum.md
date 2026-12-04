@@ -94,7 +94,7 @@ An invariant tester has $`\sigma=\lambda_+ \Pi_+ +\lambda_-\Pi_-`$, with $`6\lam
 Order the wires as $`O_2,I_2,O_1,I_1`$. The normalization of a deterministic two-round tester has the form
 
 ```math
-\Theta=I_{O_2}\otimes \Xi,qquad
+\Theta=I_{O_2}\otimes \Xi,\qquad
 \Xi\succeq0,\qquad
 \mathrm{Tr}_{I_2}\Xi=I_{O_1}\otimes I_{I_1}/3 .
 ```

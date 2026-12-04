@@ -11,6 +11,9 @@ routes are:
   parallel witness, and worst thresholds in all dimensions with distinct orbits.
 - science/qutrit-optimum.md: exact two-call parallel and fixed-order causal
   optima, coherent routing circuit, and a fixed-confidence near-inverse example.
+- science/orthogonal-basis.md: four-level forward-versus-inverse comparison
+  across known, unknown real and unknown complex bases, with exact two-call
+  optima for the real promise and a reciprocal Quantum-Orientation-Test link.
 - references/RELATED_WORK.md and references/references.bib: primary sources,
   inherited ingredients and model differences.
 - verification/README.md: deterministic numerical and symbolic checks and

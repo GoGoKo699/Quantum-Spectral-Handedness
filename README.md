@@ -22,6 +22,12 @@ In general, the first positive bias occurs when a product of characteristic coef
 
 The threshold identifies a strictly positive advantage. For $`U=\mathrm{diag}(1,1,e^{i\theta})`$ with small positive $`\theta`$, two calls suffice for positive bias, while constant-confidence discrimination costs $`\Theta(1/\theta)`$ calls. The qutrit account gives both the powered circuit and the matching hybrid bound.
 
+## An unknown real basis
+
+For one four-level gate, the forward and inverse spectra coincide and remain indistinguishable under arbitrary complex basis changes. Restricting the unknown change of basis to real orthogonal matrices makes two calls sufficient. The [exact comparison](science/orthogonal-basis.md) gives two-call worst-case probabilities of 0.765319232262 in parallel and 0.854756228501 with fixed-order adaptive processing.
+
+The paired [Quantum-Orientation-Test](https://github.com/GoGoKo699/Quantum-Orientation-Test) project uses the same real structure to test orientation through the Hodge decomposition.
+
 ## Read and reproduce
 
 | Route | Content |
@@ -29,6 +35,7 @@ The threshold identifies a strictly positive advantage. For $`U=\mathrm{diag}(1,
 | [Model](science/model.md) | Promise, nuisance, scoring and main results |
 | [Exact query threshold](science/query-threshold.md) | Balanced invariants, parallel witness and sharp dimension dependence |
 | [Qutrit optima](science/qutrit-optimum.md) | Two-call circuit, parallel and causal converses, and fixed-confidence cost |
+| [Real-basis inversion](science/orthogonal-basis.md) | Four-level comparison of calibrated, unknown real, and unknown complex bases |
 | [Learning route](learning/README.md) | Watrous bridge and 30 milestones |
 | [Related work](references/RELATED_WORK.md) | Primary sources and model differences |
 | [Verification](verification/README.md) | Reproduction commands and finite scope |
