@@ -53,6 +53,12 @@ A Pauli $`Y`$ measurement on the control yields a binary decision with success $
 
 Watrous's discrimination theorem evaluates the final measurement after a strategy has selected its inputs and operations. The project also optimizes over the strategy. The parallel proof uses the symmetric and antisymmetric blocks. Its sequential counterpart allows memory between calls, so its converse uses causal normalization constraints in addition to a trace-norm calculation. [Qutrit converse](../science/qutrit-optimum.md)
 
+## Compare basis promises on four levels
+
+Apply the Choi convention and the Haar averaging argument to the same four-level oracle under three basis promises. A calibrated basis makes the two outputs of one probe orthogonal. An arbitrary unknown complex basis puts the forward and inverse matrices into the same conjugacy orbit. For a fixed, unknown real orthogonal basis, the one-call average has three blocks and still loses the sign. The joint two-call experiment retains the relative phase between the trace-squared amplitude and the transpose contraction $`\mathrm{Tr}(WW^{\mathsf T})`$.
+
+Watrous §§2.2.2 and 3.1.1 connect the averaged Choi tensors to the optimal final measurement. For the real basis, the pairing tensors supply the Haar projection and the two-call tester normalization determines which input weights are operationally available. Recover the parallel and adaptive scores from the four skew blocks, then use the rational verifier to bound them without sampling bases. [Four-level proof and reproduction](../science/orthogonal-basis.md)
+
 ## Amplify before measuring
 
 For the qutrit spectrum $`(1,1,e^{i\theta})`$ with small positive $`\theta`$, the two-call readout has bias proportional to $`\theta^3`$. Repeating that measurement independently therefore needs order $`\theta^{-6}`$ calls for fixed confidence. A different strategy composes ordinary calls on the same wire before each of the two readout slots, charging every call. Choose the number of compositions so the powered gate has a phase near $`2\pi/3`$ and gives a constant bias. This uses order $`\theta^{-1}`$ calls. A hybrid argument that changes one oracle slot at a time proves the matching order over all fixed-order strategies for that family. [Fixed-confidence analysis](../science/qutrit-optimum.md#fixed-confidence-near-inversion-symmetry)

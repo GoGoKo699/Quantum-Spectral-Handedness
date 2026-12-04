@@ -1,6 +1,6 @@
 # Thirty milestones for spectral handedness
 
-The map follows a single question. How many ordinary calls to a unitary channel reveal whether its eigenphases have been reversed when its eigenbasis is hidden? The first 12 milestones connect the relevant physical and mathematical objects into the experiment. The remaining 18 develop the query threshold and the full qutrit comparison. The [Watrous bridge](WATROUS_BRIDGE.md) identifies the book sections and translates the conventions used here.
+The map follows a single question. How many ordinary calls to a unitary channel reveal whether its eigenphases have been reversed when its eigenbasis is hidden? The first 12 milestones connect the relevant physical and mathematical objects into the experiment. The remaining 18 develop the query threshold and the qutrit comparison, with the four-level real-basis example as a second test of the same methods. The [Watrous bridge](WATROUS_BRIDGE.md) identifies the book sections and translates the conventions used here.
 
 ## Background and preliminaries
 
@@ -36,9 +36,9 @@ The map follows a single question. How many ordinary calls to a unitary channel 
 
 **Dependencies and story role.** Uses M01–M02. Turn the single operation into the two promised families.
 
-**Conceptual connection.** Coinciding spectra up to phase make the forward and inverse families identical as channel sets.
+**Conceptual connection.** Coinciding spectra up to phase make the forward and inverse families identical under arbitrary complex basis changes. The four-level example compares that case with a real orthogonal restriction on the same basis change.
 
-**Source pointers.** Watrous §1.1 and the [oracle promise](../science/model.md).
+**Source pointers.** Watrous §1.1, the [oracle promise](../science/model.md), and the [basis comparison](../science/orthogonal-basis.md).
 
 ### M04 — Query slots and physical resources
 
@@ -158,9 +158,9 @@ The map follows a single question. How many ordinary calls to a unitary channel 
 
 **Dependencies and story role.** Uses M05–M06 and M11–M12. Find the first obstruction in the smallest query budget.
 
-**Conceptual connection.** An imaginary relative phase across multiple visits is the information the one-call twirl loses.
+**Conceptual connection.** An imaginary relative phase across multiple visits is the information the one-call twirl loses. In the real-basis example, the scalar, symmetric traceless and skew-symmetric one-call blocks have equal weights for the two hypotheses, while two calls retain a transpose contraction.
 
-**Source pointers.** Watrous §7.2.1, [one-query bridge](WATROUS_BRIDGE.md#averaging-over-one-hidden-basis) and the [qutrit calculation](../science/qutrit-optimum.md).
+**Source pointers.** Watrous §7.2.1, [one-query bridge](WATROUS_BRIDGE.md#averaging-over-one-hidden-basis), the [qutrit calculation](../science/qutrit-optimum.md), and the [real one-call twirl](../science/orthogonal-basis.md#one-call-equality-and-an-explicit-two-call-test).
 
 ### M14 — One operator records all fixed-order tests
 
@@ -338,9 +338,9 @@ The map follows a single question. How many ordinary calls to a unitary channel 
 
 **Dependencies and story role.** Uses M08, M11, M14, M25 and M27. Match the circuit with a converse for unrestricted fixed-order inter-call control.
 
-**Conceptual connection.** The resulting success probability is exact even when a sequential tester uses more memory than the attaining circuit.
+**Conceptual connection.** The resulting success probability is exact even when a sequential tester uses more memory than the attaining circuit. The four-level example uses the same causal partial trace condition and a different commutant.
 
-**Source pointers.** [Causal normalization and optimum](../science/qutrit-optimum.md).
+**Source pointers.** [Qutrit causal normalization and optimum](../science/qutrit-optimum.md) and [orthogonal skew blocks](../science/orthogonal-basis.md#reduction-to-four-skew-blocks).
 
 ### M29 — Two exact scores at the same spectrum
 
@@ -350,9 +350,9 @@ The map follows a single question. How many ordinary calls to a unitary channel 
 
 **Dependencies and story role.** Uses M23–M28. Put existence, achievability and optimality into a single concrete experiment.
 
-**Conceptual connection.** Parallel access attains the earliest detectable budget, while causal access can improve the available signal at that budget.
+**Conceptual connection.** Parallel access attains the earliest detectable budget, while causal access can improve the available signal at that budget. Compare the two exact four-level scores with the qutrit scores to see the same advantage under a different basis promise.
 
-**Source pointers.** [Exact qutrit scores](../science/qutrit-optimum.md) and the [worked example](WATROUS_BRIDGE.md#a-qutrit-with-two-equal-eigenvalues).
+**Source pointers.** [Exact qutrit scores](../science/qutrit-optimum.md), [four-level scores](../science/orthogonal-basis.md), and the [worked example](WATROUS_BRIDGE.md#a-qutrit-with-two-equal-eigenvalues).
 
 ### M30 — From first signal to reliable decisions
 

@@ -31,9 +31,14 @@ For distinct orbits, the first positive bias is the first degree at which a phas
 
 At $`d=3`$, two calls reach that threshold for every distinct pair, and the fixed-order causal optimum strictly exceeds the parallel optimum. The [qutrit proof](qutrit-optimum.md) also studies the fixed-confidence cost as the two promises approach each other.
 
+## Restricting the basis group
+
+The same scoring and access rules apply when the conjugating basis is calibrated or is restricted to a fixed, unknown real orthogonal matrix. The basis group changes which tensor contractions survive averaging. For the [four-level real-basis example](orthogonal-basis.md), the eigenvalue multiset is invariant under inversion. The arbitrary complex basis model therefore gives chance success at every budget. The real orthogonal model retains an additional transpose contraction and separates the two signs with two ordinary calls. The calibrated model resolves the sign with one call.
+
 | Question | Scientific account |
 | --- | --- |
 | What is the first spectral invariant that can be measured? | [Exact query threshold](query-threshold.md) |
 | How does the two-call circuit work, and what is its optimal score? | [Qutrit optima](qutrit-optimum.md) |
+| When does a fixed unknown real basis change the outcome? | [Four-level real-basis inversion](orthogonal-basis.md) |
 | Which parts use established theory? | [Related work](../references/RELATED_WORK.md) |
 | How can the finite calculations be reproduced? | [Verification](../verification/README.md) |
