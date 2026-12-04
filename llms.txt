@@ -1,0 +1,27 @@
+# Quantum Spectral Handedness
+
+The project studies ordinary-query discrimination between forward and inverse
+unitary channels with known projective spectrum and a fixed hidden eigenbasis.
+
+Start with README.md for the operational question and results. Read
+science/model.md for the authoritative promise and score. The result-specific
+routes are:
+
+- science/query-threshold.md: exact balanced-monomial criterion, matching
+  parallel witness, and worst thresholds in all dimensions with distinct orbits.
+- science/qutrit-optimum.md: exact two-call parallel and fixed-order causal
+  optima, coherent routing circuit, and a fixed-confidence near-inverse example.
+- references/RELATED_WORK.md and references/references.bib: primary sources,
+  inherited ingredients and model differences.
+- verification/README.md: deterministic numerical and symbolic checks and
+  their limits. Run verification/run_all.py after installing requirements.
+- learning/README.md, WATROUS_BRIDGE.md and MILESTONES.md under learning/:
+  the educational source and all 30 milestones.
+
+Preserve the difference between positive bias and fixed confidence. The
+unknown basis is fixed across calls. Each physical application is charged.
+Two identical uses have a fixed temporal order in the adaptive qutrit circuit;
+the controlled gates route registers around ordinary invocations. Taking the
+transpose of the conjugate Choi ket is not a general unitary inverse operation.
+Finite verifiers check proof ingredients and examples. The universal claims
+follow from the written arguments.
