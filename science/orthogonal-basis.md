@@ -67,7 +67,7 @@ The Haar projection can be computed exactly. For each pairing $`\pi`$ of eight s
 \mathrm{vec}\bigl(2\mathrm{Im}(vv^\dagger)\bigr).
 ```
 
-Let $`C=-\sum_{a<b}(\sum_{r=1}^4(E_{ab}-E_{ba})_r)^2`$, the total orthogonal Casimir, and let $`D_c`$ be the part of $`D`$ on the eigenspace $`C=c`$. The only contributing values are $`c=0,4,8,12`$. The nonzero eigenvalues of $`\sqrt T\,iD_c\sqrt T`$ are $`\pm\sqrt{q_c}`$, each with multiplicity $`d_c=1,6,9,10`$, respectively. Set $`q_c=0`$ when a block vanishes. These block identities follow from
+Let $`C=-\sum_{a\lt b}(\sum_{r=1}^4(E_{ab}-E_{ba})_r)^2`$, the total orthogonal Casimir, and let $`D_c`$ be the part of $`D`$ on the eigenspace $`C=c`$. The only contributing values are $`c=0,4,8,12`$. The nonzero eigenvalues of $`\sqrt T\,iD_c\sqrt T`$ are $`\pm\sqrt{q_c}`$, each with multiplicity $`d_c=1,6,9,10`$, respectively. Set $`q_c=0`$ when a block vanishes. These block identities follow from
 
 ```math
 (D_cT)^3=-q_cD_cT,\qquad q_c=-\mathrm{Tr}((D_cT)^2)/(2d_c).
@@ -139,7 +139,7 @@ The equality is coefficientwise for the normalizations above. This form shows th
 The optimum lies on the face with $`h=t_0+3t_1+3t_2+6t_3-t_4-t_5-2t_8=0`$, since $`h`$ is the eigenvalue on the fully symmetric traceless three-tensor space. The exact candidate has $`\Xi\succeq0`$, positive $`q_c`$, and satisfies
 
 ```math
-\nabla_{t_1,\ldots,t_8}\Bigl(\sum_c d_c\sqrt{q_c}\Bigr)=-\mu\nabla h,\qquad \mu>0.
+\nabla_{t_1,\ldots,t_8}\Bigl(\sum_c d_c\sqrt{q_c}\Bigr)=-\mu\nabla h,\qquad \mu\gt0.
 ```
 
 For every feasible $`t'`$ we have $`h(t')\ge0`$, so concavity bounds the objective at $`t'`$ by its candidate value minus $`\mu h(t')`$. The univariate root certificate reconstructs the feasible stationary point, checks the normal derivative and proves the stated exact algebraic value.
@@ -191,7 +191,7 @@ Squaring it and imposing $`L^2 D_s=1`$ yields the displayed polynomial. The isol
 
 ## Certified numerical bounds
 
-The independent numerical-bounds verifier constructs feasible rational normalizations for both regimes. It bounds the resulting values with integer square roots. For each regime it constructs $`\Omega=\sum_c -D_cT D_c/s_c\succeq\pm iD`$, where $`0<s_c\le\sqrt{q_c}`$ is rational. The individual inequalities follow from the two nonzero eigenvalues of each weighted skew block. Therefore for every competing $`T'`$,
+The independent numerical-bounds verifier constructs feasible rational normalizations for both regimes. It bounds the resulting values with integer square roots. For each regime it constructs $`\Omega=\sum_c -D_cT D_c/s_c\succeq\pm iD`$, where $`0\lt s_c\le\sqrt{q_c}`$ is rational. The individual inequalities follow from the two nonzero eigenvalues of each weighted skew block. Therefore for every competing $`T'`$,
 
 ```math
 \|\sqrt{T'}\Delta\sqrt{T'}\|_1\le\mathrm{Tr}(\Omega T').
