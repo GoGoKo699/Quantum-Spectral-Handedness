@@ -3,7 +3,7 @@
 The test uses the four-level gate
 
 ```math
-U=\operatorname{diag}\!\left(\frac{1+i}{2}\begin{pmatrix}1&1\\-1&1\end{pmatrix},-i,1\right).
+U=\mathrm{diag}\!\left(\frac{1+i}{2}\begin{pmatrix}1&1\\-1&1\end{pmatrix},-i,1\right).
 ```
 
 A trial supplies the ordinary channel of $`W_\pm=Q U^{\pm1} Q^{\mathsf T}`$, with $`Q\in O(4)`$ fixed and unknown. Use equal prior probabilities and score every trial. Known controls, auxiliary systems and memory are allowed.
@@ -31,9 +31,9 @@ For an explicit two-call test, send the two inputs of a canonical purification o
 ```math
 \begin{aligned}
 \langle a|W_\pm\otimes W_\pm\rangle\rangle
-&=\frac{\operatorname{Tr}(W_\pm W_\pm^{\mathsf T})}{4}=\pm i/2,\\
+&=\frac{\mathrm{Tr}(W_\pm W_\pm^{\mathsf T})}{4}=\pm i/2,\\
 \langle b|W_\pm\otimes W_\pm\rangle\rangle
-&=\frac{(\operatorname{Tr}W_\pm)^2-\operatorname{Tr}(W_\pm^2)}{2\sqrt6}
+&=\frac{(\mathrm{Tr}W_\pm)^2-\mathrm{Tr}(W_\pm^2)}{2\sqrt6}
 =\frac{2}{\sqrt6}.
 \end{aligned}
 ```
@@ -53,7 +53,7 @@ A real reflection of the first plane conjugates $`U^\dagger`$ to $`\overline U`$
 
 ```math
 T=I_{O_2}\otimes\Xi,\qquad \Xi\succeq0,\qquad
-\operatorname{Tr}_{I_2}\Xi=I_{O_1 I_1}/4.
+\mathrm{Tr}_{I_2}\Xi=I_{O_1 I_1}/4.
 ```
 
 For parallel access $`T=I_{O_2O_1}\otimes\rho_{I_2I_1}`$ in grouped order. The optimal measurement for fixed $`T`$ gives success $`1/2+\|\sqrt T\Delta\sqrt T\|_1/4`$, by factoring the two positive outcome operators against their sum $`T`$.
@@ -63,14 +63,14 @@ The adaptive normalization has a direct implementation. Use an initial normalize
 The Haar projection can be computed exactly. For each pairing $`\pi`$ of eight slots, let $`P_\pi`$ be the tensor with entries $`\prod_{(a,b)\in\pi}\delta_{i_ai_b}`$, and put the 105 tensors into the columns of $`P`$. The pairings span the invariant tensors and their Gram matrix is nonsingular here. For $`v=|U\rangle\rangle^{\otimes2}`$,
 
 ```math
-\operatorname{vec}D=P(P^{\mathsf T}P)^{-1}P^{\mathsf T}
-\operatorname{vec}\bigl(2\operatorname{Im}(vv^\dagger)\bigr).
+\mathrm{vec}D=P(P^{\mathsf T}P)^{-1}P^{\mathsf T}
+\mathrm{vec}\bigl(2\mathrm{Im}(vv^\dagger)\bigr).
 ```
 
 Let $`C=-\sum_{a<b}(\sum_{r=1}^4(E_{ab}-E_{ba})_r)^2`$, the total orthogonal Casimir, and let $`D_c`$ be the part of $`D`$ on the eigenspace $`C=c`$. The only contributing values are $`c=0,4,8,12`$. The nonzero eigenvalues of $`\sqrt T\,iD_c\sqrt T`$ are $`\pm\sqrt{q_c}`$, each with multiplicity $`d_c=1,6,9,10`$, respectively. Set $`q_c=0`$ when a block vanishes. These block identities follow from
 
 ```math
-(D_cT)^3=-q_cD_cT,\qquad q_c=-\operatorname{Tr}((D_cT)^2)/(2d_c).
+(D_cT)^3=-q_cD_cT,\qquad q_c=-\mathrm{Tr}((D_cT)^2)/(2d_c).
 ```
 
 They can be checked by polynomial coefficient comparison with the normalizations below. Equivalently, under the spin cover of $`SO(4)`$, the four active Casimir values correspond to $`(0,0)`$, $`(1,0)\oplus(0,1)`$, $`(1,1)`$ and $`(2,0)\oplus(0,2)`$, respectively. The exact unweighted skew ranks are $`2,12,18,20`$. Reflections exchange the two spins in each paired sector, so the skew rank is two on the multiplicity coordinates of each contributing irreducible sector. The trace identity follows after any invariant input weighting. The weighted skew blocks then give success $`1/2+\tfrac12\sum_c d_c\sqrt{q_c}`$.
@@ -194,10 +194,10 @@ Squaring it and imposing $`L^2 D_s=1`$ yields the displayed polynomial. The isol
 The independent numerical-bounds verifier constructs feasible rational normalizations for both regimes. It bounds the resulting values with integer square roots. For each regime it constructs $`\Omega=\sum_c -D_cT D_c/s_c\succeq\pm iD`$, where $`0<s_c\le\sqrt{q_c}`$ is rational. The individual inequalities follow from the two nonzero eigenvalues of each weighted skew block. Therefore for every competing $`T'`$,
 
 ```math
-\|\sqrt{T'}\Delta\sqrt{T'}\|_1\le\operatorname{Tr}(\Omega T').
+\|\sqrt{T'}\Delta\sqrt{T'}\|_1\le\mathrm{Tr}(\Omega T').
 ```
 
-For parallel access the verifier bounds the output partial trace of $`\Omega`$ by a scalar. For adaptive access it checks $`I_{I_2}\otimes Y\succeq\operatorname{Tr}_{O_2}\Omega`$, giving $`\operatorname{Tr}(\Omega T')\le\operatorname{Tr}(Y)/4`$. Fraction-free elimination proves these upper bounds.
+For parallel access the verifier bounds the output partial trace of $`\Omega`$ by a scalar. For adaptive access it checks $`I_{I_2}\otimes Y\succeq\mathrm{Tr}_{O_2}\Omega`$, giving $`\mathrm{Tr}(\Omega T')\le\mathrm{Tr}(Y)/4`$. Fraction-free elimination proves these upper bounds.
 
 | Model | Lower bound | Upper bound |
 | --- | ---: | ---: |
@@ -208,7 +208,7 @@ Run [verify_orthogonal_handedness.py](../verification/verify_orthogonal_handedne
 
 ## Relation to the two projects
 
-Both representatives here have determinant $`+1`$. The inversion test uses the known real structure through $`\operatorname{Tr}(WW^{\mathsf T})`$, which is related to the real structure used by the Hodge test in [Quantum-Orientation-Test](https://github.com/GoGoKo699/Quantum-Orientation-Test). The [arbitrary complex basis promise](model.md) identifies the inverse and forward orbits in this example. Its causal tester formalism applies after restricting the basis group, with a strict adaptive advantage.
+Both representatives here have determinant $`+1`$. The inversion test uses the known real structure through $`\mathrm{Tr}(WW^{\mathsf T})`$, which is related to the real structure used by the Hodge test in [Quantum-Orientation-Test](https://github.com/GoGoKo699/Quantum-Orientation-Test). The [arbitrary complex basis promise](model.md) identifies the inverse and forward orbits in this example. Its causal tester formalism applies after restricting the basis group, with a strict adaptive advantage.
 
 - John Watrous, *The Theory of Quantum Information* (Cambridge University Press, 2018), §§3.1.1 and 3.3.1–3.3.2. [Author’s edition](https://cs.uwaterloo.ca/~watrous/TQI/)
 - G. Chiribella, G. M. D’Ariano and P. Perinotti, *Theoretical framework for quantum networks*, Phys. Rev. A **80**, 022339 (2009). [Paper](https://arxiv.org/abs/0904.4483)
