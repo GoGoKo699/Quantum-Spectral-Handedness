@@ -11,7 +11,7 @@ A trial supplies the ordinary channel of $`W_\pm=Q U^{\pm1} Q^{\mathsf T}`$, wit
 | Basis promise | One call | Two parallel calls | Two fixed-order calls |
 | --- | ---: | ---: | ---: |
 | Calibrated conjugating basis $`Q`$ | $`1`$ | $`1`$ | $`1`$ |
-| Unknown $`Q\in O(4)`$ | $`1/2`$ | $`0.765319232262\ldots`$ | $`0.854756228501\ldots`$ |
+| Unknown $`Q\in O(4)`$ | $`1/2`$ | $`0.765319232262183\ldots`$ | $`0.854756228500919\ldots`$ |
 | Unknown $`Q\in U(4)`$ | $`1/2`$ | $`1/2`$ | $`1/2`$ |
 
 For the calibrated case, query $`Q(e_3+e_4)/\sqrt2`$ with coordinates indexed from $`1`$. The two output states are orthogonal. For the complex case, replace $`Q^{\mathsf T}`$ by $`Q^\dagger`$. The inverse and forward orbits coincide because the eigenvalue multiset $`\{1,1,i,-i\}`$ is invariant under inversion. Haar averaging gives chance success at every query count.
