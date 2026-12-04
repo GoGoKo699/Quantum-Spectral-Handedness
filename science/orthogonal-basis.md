@@ -120,12 +120,27 @@ Here is the invariant normalization and face computation underlying the formula.
 
 The real symmetric pairing commutant has dimension 11, and the partial trace imposes three independent equations. The eight directions here span the kernel. The coefficient rows below describe $`q_c=k_c(A_c B_c-\gamma_c L_c^2)`$ as forms in $`(t_0,\ldots,t_8)`$.
 
-| $`c`$ | $`d_c`$ | $`k_c`$ | $`\gamma_c`$ | $`A_c`$ coefficients | $`B_c`$ coefficients | $`L_c`$ coefficients |
-| ---: | ---: | ---: | ---: | --- | --- | --- |
-| 0 | 1 | $`32/27`$ | $`3/2`$ | $`1,3,0,3/2,8,-1,27/2,-9/2,-1/2`$ | $`1,-5,1,-5,5,-1,-15,-3,-1`$ | $`0,0,2,1,6,0,3,3,1`$ |
-| 4 | 6 | $`4/27`$ | $`3`$ | $`1,-1,3,0,-1,5,-3,9,0`$ | $`1,-1,-5,0,-1,1,-1,-5,0`$ | $`0,0,0,0,0,2,1,1,0`$ |
-| 8 | 9 | $`8/81`$ | $`32/9`$ | $`1,3,3,6,13/3,13/3,8,8,26/3`$ | $`1,-3,-3,-6,-1/3,-1/3,-4,-4,-2/3`$ | $`0,0,0,0,1,1,0,0,2`$ |
-| 12 | 10 | $`4/675`$ | $`12`$ | $`1,-3,-3,-6,-1,-1,0,0,-2`$ | $`1,1,1,-2,-1,-1,0,0,2`$ | $`0,1,-1,0,0,0,0,0,0`$ |
+| $`c`$ | $`d_c`$ | $`k_c`$ | $`\gamma_c`$ |
+| ---: | ---: | ---: | ---: |
+| 0 | 1 | $`32/27`$ | $`3/2`$ |
+| 4 | 6 | $`4/27`$ | $`3`$ |
+| 8 | 9 | $`8/81`$ | $`32/9`$ |
+| 12 | 10 | $`4/675`$ | $`12`$ |
+
+| $`c`$ | Form | Coefficients in order |
+| ---: | --- | --- |
+| 0 | $`A_c`$ | $`1,3,0,3/2,8,-1,27/2,-9/2,-1/2`$ |
+| 0 | $`B_c`$ | $`1,-5,1,-5,5,-1,-15,-3,-1`$ |
+| 0 | $`L_c`$ | $`0,0,2,1,6,0,3,3,1`$ |
+| 4 | $`A_c`$ | $`1,-1,3,0,-1,5,-3,9,0`$ |
+| 4 | $`B_c`$ | $`1,-1,-5,0,-1,1,-1,-5,0`$ |
+| 4 | $`L_c`$ | $`0,0,0,0,0,2,1,1,0`$ |
+| 8 | $`A_c`$ | $`1,3,3,6,13/3,13/3,8,8,26/3`$ |
+| 8 | $`B_c`$ | $`1,-3,-3,-6,-1/3,-1/3,-4,-4,-2/3`$ |
+| 8 | $`L_c`$ | $`0,0,0,0,1,1,0,0,2`$ |
+| 12 | $`A_c`$ | $`1,-3,-3,-6,-1,-1,0,0,-2`$ |
+| 12 | $`B_c`$ | $`1,1,1,-2,-1,-1,0,0,2`$ |
+| 12 | $`L_c`$ | $`0,1,-1,0,0,0,0,0,0`$ |
 
 To reproduce the quadratic coefficients, scale $`D_c=G_c/b_c`$ to a primitive integer matrix $`G_c`$. Put $`w=G_c e_j`$ and $`v=G_c w`$, with zero-based indices $`j=0,1,0,5`$ in the four blocks. Then the trace expression for $`q_c`$ equals
 

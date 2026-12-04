@@ -24,7 +24,9 @@ The threshold identifies a strictly positive advantage. For $`U=\mathrm{diag}(1,
 
 ## An unknown real basis
 
-For one four-level gate, the forward and inverse spectra coincide and remain indistinguishable under arbitrary complex basis changes. Restricting the unknown change of basis to real orthogonal matrices makes two calls sufficient. The [exact comparison](science/orthogonal-basis.md) gives two-call worst-case probabilities of 0.765319232262 in parallel and 0.854756228501 with fixed-order adaptive processing. The paired [Quantum-Orientation-Test](https://github.com/GoGoKo699/Quantum-Orientation-Test) project uses the same real structure to test orientation through the Hodge decomposition.
+For one four-level gate, the forward and inverse spectra coincide and remain indistinguishable under arbitrary complex basis changes. Restricting the unknown change of basis to real orthogonal matrices makes two calls sufficient. The [exact comparison](science/orthogonal-basis.md) gives two-call worst-case probabilities of 0.765319232262 in parallel and 0.854756228501 with fixed-order adaptive processing.
+
+The paired [Quantum-Orientation-Test](https://github.com/GoGoKo699/Quantum-Orientation-Test) project uses the same real structure to test orientation through the Hodge decomposition.
 
 ## Read and reproduce
 
