@@ -113,8 +113,10 @@ Compress $`\Theta`$ to the two sector paths in each shared irrep of $`\Delta`$. 
 H_1=\begin{pmatrix}
 a+b+2c+2d+4e & \sqrt2(d-c)\\
 \sqrt2(d-c) & a-b+c+d-2e
-\end{pmatrix},
-\qquad
+\end{pmatrix}.
+```
+
+```math
 H_8=\begin{pmatrix}
 a+b+5(c+d+2e)/4 & \sqrt5(d-c)/4\\
 \sqrt5(d-c)/4 & a-b+(c+d-2e)/4
